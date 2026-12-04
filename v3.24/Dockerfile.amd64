@@ -1,4 +1,4 @@
-FROM amd64/alpine:3.24 AS build
+FROM amd64/alpine:3.24@sha256:14918913a4f010a7bd0d0a4c04c6093cf0502ba975e3edfeb65dc013c5be3113 AS build
 
 RUN apk add -U curl ca-certificates
 
@@ -16,7 +16,7 @@ RUN curl -sSLo /tmp/gomplate https://github.com/hairyhenderson/gomplate/releases
   chmod +x /tmp/gomplate && \
   /tmp/gomplate --help >/dev/null
 
-FROM amd64/alpine:3.24
+FROM amd64/alpine:3.24@sha256:14918913a4f010a7bd0d0a4c04c6093cf0502ba975e3edfeb65dc013c5be3113
 
 ENV CRON_ENABLED=false
 ENV TERM=xterm
