@@ -3,7 +3,7 @@ FROM arm32v6/alpine:3.22@sha256:2e51cca06e432890c1fd6f76abb2a2119eb45ddc33473a2f
 RUN apk add -U curl ca-certificates
 
 # renovate: datasource=github-releases depName=thegeeklab/wait-for
-ENV WAITFOR_VERSION=0.4.4
+ENV WAITFOR_VERSION=0.4.5
 
 RUN curl -sSLo /tmp/wait-for-it https://github.com/thegeeklab/wait-for/releases/download/v${WAITFOR_VERSION}/wait-for && \
   chmod +x /tmp/wait-for-it && \
